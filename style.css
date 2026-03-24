@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    max-width: 1200px;
+    margin: auto;
+    background-color: blanchedalmond;
+    color: rgb(54, 54, 54);
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 2fr; 
+    grid-template-areas: 
+    "h h h"
+    "as ar ar"
+    "f f f";
+}
+
+aside{
+    grid-area: as;
+    padding: 30px;
+    border: solid 1px black;
+}
+
+article{
+    grid-area: ar;
+    padding: 30px;
+    border: solid 1px black;
+}
+
+header{
+    grid-area: h;
+    padding: 30px;
+    border: solid 1px black;
+}
+
+footer{
+    grid-area: f;
+    margin: auto;
+    border: solid 1px black;
+}
+
+nav a{
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+
+nav:hover{
+    background-color: rgb(252, 206, 138);
+}
+
+nav a:hover{
+    color: rgb(0, 32, 30);
+}
+
+nav{
+    padding: 30px;
+    font-size: 20px;
+    grid-area: n;
+    border: solid 1px black;
+}
+
+img{
+    max-width: 100%;
+    border-radius: 10%;
+}
+
+aside h2{
+    font-style: italic;
+}
+
+h1{
+    letter-spacing: 2pt;
+}
+
+p{
+    text-align: justify;
+}
+
+#kepszoveg img{
+    float: left;
+    margin-right: 15px;
+    width: 40%; 
+}    
+
+@media (max-width: 800px) {
+
+    main {
+        grid-template-columns: 1fr; 
+        grid-template-areas: 
+            "h"
+            "ar"
+            "as"
+            "f"
+    }
+}
